@@ -1,4 +1,4 @@
-# Number Guessing Game CLI 🎯
+# [Number Guessing Game CLI](https://roadmap.sh/projects/number-guessing-game) 🎯
 
 A fun and interactive command-line number guessing game built with Node.js. Test your luck and intuition by guessing a randomly generated number between 1 and 100!
 
